@@ -15,11 +15,11 @@ Este repositorio contiene los **instaladores y la documentación**. El software 
 
 ## Descargar
 
-Versión actual: **v0.42.1**, en [Releases](https://github.com/SoporteNISChile/vulneraos_public/releases/latest).
+La última versión siempre está en la [página de Releases](https://github.com/SoporteNISChile/vulneraos_public/releases/latest) — el comando de instalación de abajo siempre la descarga.
 
 | | |
 |---|---|
-| Consola (Ubuntu 22.04 / 24.04 / 26.04, amd64 o arm64) | `install.sh` + `vulneraos_0.42.1_amd64.deb` (o `_arm64.deb`) |
+| Consola (Ubuntu 22.04 / 24.04 / 26.04, amd64 o arm64) | `install.sh` + `vulneraos_0.42.7_amd64.deb` (o `_arm64.deb`) |
 | Agente Linux | `.deb` (Debian/Ubuntu), `.rpm` (RHEL/Rocky/AlmaLinux), `.apk` (Alpine) |
 | Agente Windows | `.msi` (GPO / Intune / SCCM) o `.exe` |
 | Verificación | `SHA256SUMS`, `SHA256SUMS.sig`, `vulneraos-release-linux-amd64` |
@@ -27,8 +27,9 @@ Versión actual: **v0.42.1**, en [Releases](https://github.com/SoporteNISChile/v
 ## Instalar la consola
 
 ```bash
-curl -fLO https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/install.sh
-curl -fLO https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/vulneraos_0.42.1_amd64.deb
+cd ~
+curl -fLO https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/install.sh
+curl -fLO https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/vulneraos_0.42.7_amd64.deb
 sudo bash install.sh
 ```
 

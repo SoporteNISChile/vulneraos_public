@@ -18,30 +18,37 @@ Los agentes nunca abren un puerto en escucha: se conectan hacia la consola con T
 
 ## Descargas
 
-Versión actual: **0.42.1**. Cada archivo aparece en `SHA256SUMS`, firmado con la llave de publicación de VulneraOS
+Versión actual: **0.42.7**. Cada archivo aparece en `SHA256SUMS`, firmado con la llave de publicación de VulneraOS
 (ver [Verificar las descargas](#verificar-las-descargas)). Todas las versiones: [GitHub](https://github.com/SoporteNISChile/vulneraos_public/releases).
 
 | Archivo | Para |
 |---|---|
-| [`install.sh`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/install.sh) | Instalador de la consola (Ubuntu) |
-| [`vulneraos_0.42.1_amd64.deb`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/vulneraos_0.42.1_amd64.deb) · [`arm64`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/vulneraos_0.42.1_arm64.deb) | Paquete de la consola |
-| [`vulneraos-agent_0.42.1_amd64.deb`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/vulneraos-agent_0.42.1_amd64.deb) · [`arm64`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/vulneraos-agent_0.42.1_arm64.deb) | Agente Linux, Debian/Ubuntu |
-| [`vulneraos-agent_0.42.1_amd64.rpm`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/vulneraos-agent_0.42.1_amd64.rpm) · [`arm64`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/vulneraos-agent_0.42.1_arm64.rpm) | Agente Linux, RHEL/Rocky/AlmaLinux |
-| [`vulneraos-agent_0.42.1_amd64.apk`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/vulneraos-agent_0.42.1_amd64.apk) · [`arm64`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/vulneraos-agent_0.42.1_arm64.apk) | Agente Linux, Alpine |
-| [`vulneraos-agent_0.42.1_amd64.msi`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/vulneraos-agent_0.42.1_amd64.msi) | Agente Windows, MSI para GPO / Intune / SCCM |
-| [`vulneraos-agent_0.42.1_amd64.exe`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/vulneraos-agent_0.42.1_amd64.exe) · [`arm64`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/vulneraos-agent_0.42.1_arm64.exe) | Agente Windows, ejecutable |
-| [`SHA256SUMS`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/SHA256SUMS) · [`SHA256SUMS.sig`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/SHA256SUMS.sig) · [`vulneraos-release-linux-amd64`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/vulneraos-release-linux-amd64) | Sumas de verificación, firma y herramienta de verificación |
+| [`install.sh`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/install.sh) | Instalador de la consola (Ubuntu) |
+| [`vulneraos_0.42.7_amd64.deb`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/vulneraos_0.42.7_amd64.deb) · [`arm64`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/vulneraos_0.42.7_arm64.deb) | Paquete de la consola |
+| [`vulneraos-agent_0.42.7_amd64.deb`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/vulneraos-agent_0.42.7_amd64.deb) · [`arm64`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/vulneraos-agent_0.42.7_arm64.deb) | Agente Linux, Debian/Ubuntu |
+| [`vulneraos-agent_0.42.7_amd64.rpm`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/vulneraos-agent_0.42.7_amd64.rpm) · [`arm64`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/vulneraos-agent_0.42.7_arm64.rpm) | Agente Linux, RHEL/Rocky/AlmaLinux |
+| [`vulneraos-agent_0.42.7_amd64.apk`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/vulneraos-agent_0.42.7_amd64.apk) · [`arm64`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/vulneraos-agent_0.42.7_arm64.apk) | Agente Linux, Alpine |
+| [`vulneraos-agent_0.42.7_amd64.msi`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/vulneraos-agent_0.42.7_amd64.msi) | Agente Windows, MSI para GPO / Intune / SCCM |
+| [`vulneraos-agent_0.42.7_amd64.exe`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/vulneraos-agent_0.42.7_amd64.exe) · [`arm64`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/vulneraos-agent_0.42.7_arm64.exe) | Agente Windows, ejecutable |
+| [`SHA256SUMS`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/SHA256SUMS) · [`SHA256SUMS.sig`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/SHA256SUMS.sig) · [`vulneraos-release-linux-amd64`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/vulneraos-release-linux-amd64) | Sumas de verificación, firma y herramienta de verificación |
 
 No necesitas descargar los agentes a mano: la consola los entrega y te da un comando de instalación listo para usar
 (ver [Instalar los agentes](#instalar-los-agentes)). Los paquetes de arriba son para despliegues sin conexión o gestionados.
 
 ## Instalar la consola
 
-En un servidor Ubuntu recién instalado, como un usuario con `sudo`:
+En un servidor Ubuntu recién instalado, como un usuario con `sudo`, un solo comando fijo instala siempre la última versión:
 
 ```bash
-curl -fLO https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/install.sh
-curl -fLO https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/vulneraos_0.42.1_amd64.deb   # o _arm64.deb
+curl -fsSL https://github.com/SoporteNISChile/vulneraos_public/releases/latest/download/install.sh | sudo bash
+```
+
+¿Prefieres revisar el script antes de ejecutarlo? Descárgalo junto con el paquete y córrelo a mano:
+
+```bash
+cd ~
+curl -fLO https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/install.sh
+curl -fLO https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/vulneraos_0.42.7_amd64.deb   # o _arm64.deb
 sudo bash install.sh
 ```
 
@@ -59,21 +66,32 @@ Abre `https://<server-address>/` (al principio el certificado es autofirmado; in
 y muestra diez códigos de recuperación. Luego:
 
 1. **Espera los datos de vulnerabilidades.** La primera sincronización (NVD, CISA KEV, EPSS, avisos de las distribuciones, Microsoft)
-   toma 20–30 minutos sin una API key de NVD. El avance se ve en *Vulnerabilidades → Inteligencia de vulnerabilidades*, donde
-   también puedes agregar una API key de NVD gratuita para acelerarla.
+   descarga todo el historial de CVE, por lo que es la más lenta con diferencia: considera **unos 30 minutos** la primera vez
+   sin una API key de NVD (las siguientes son incrementales y rápidas). Hasta que termine, los escaneos no encontrarán nada.
+   El avance se ve en *Vulnerabilidades → Inteligencia de vulnerabilidades*, donde también puedes agregar una API key de NVD
+   gratuita para acelerarla.
 2. **Define el alcance de escaneo autorizado** en `/etc/vulneraos/config.yaml` (`scan.allowed_ranges`) y reinicia el servicio:
    `sudo systemctl restart vulneraos`. La consola solo escanea direcciones dentro de ese alcance.
 3. **Crea usuarios** en *Configuración → Usuarios* y, si hace falta, roles personalizados en *Configuración → Roles*.
 
 ### Actualización
 
+El mismo comando fijo instala la versión más nueva sobre una instalación existente — siempre apunta a la última versión:
+
 ```bash
-curl -fLO https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/vulneraos_0.42.1_amd64.deb
-sudo apt install ./vulneraos_0.42.1_amd64.deb
+curl -fsSL https://github.com/SoporteNISChile/vulneraos_public/releases/latest/download/install.sh | sudo bash
 ```
 
-Antes de reiniciar, el paquete escribe un respaldo de la base de datos en `/var/lib/vulneraos/backups/`. Los agentes siguen funcionando y
-se actualizan solos desde la consola.
+O, con un paquete específico que hayas descargado:
+
+```bash
+cd ~
+curl -fLO https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/vulneraos_0.42.7_amd64.deb
+sudo apt install ./vulneraos_0.42.7_amd64.deb
+```
+
+Antes de reiniciar, el paquete escribe un respaldo de la base de datos en `/var/lib/vulneraos/backups/`. Los CVE ya descargados
+se conservan, y los agentes siguen funcionando y se actualizan solos desde la consola.
 
 ### Respaldo
 
@@ -104,9 +122,9 @@ ayudante root solo se ejecuta cuando la consola pide una actualización del agen
 Con el paquete ya instalado (por ejemplo desde las descargas de arriba, o desde tu propio repositorio):
 
 ```bash
-sudo apt install ./vulneraos-agent_0.42.1_amd64.deb        # Debian/Ubuntu
-sudo dnf install ./vulneraos-agent_0.42.1_amd64.rpm        # RHEL/Rocky/AlmaLinux
-sudo apk add --allow-untrusted ./vulneraos-agent_0.42.1_amd64.apk   # Alpine
+sudo apt install ./vulneraos-agent_0.42.7_amd64.deb        # Debian/Ubuntu
+sudo dnf install ./vulneraos-agent_0.42.7_amd64.rpm        # RHEL/Rocky/AlmaLinux
+sudo apk add --allow-untrusted ./vulneraos-agent_0.42.7_amd64.apk   # Alpine
 sudo vulneraos-agent enroll -server <console>:8443 -token <token> -pin 'sha256//<pin>'
 ```
 
@@ -118,7 +136,7 @@ comprueba su SHA-256 e instala el agente como servicio de Windows, además de un
 Para un despliegue masivo usa el MSI en modo silencioso (script de inicio de GPO, Intune, SCCM):
 
 ```powershell
-msiexec /i vulneraos-agent_0.42.1_amd64.msi SERVER=<console>:443 PIN=sha256//<pin> TOKEN=<token> /qn
+msiexec /i vulneraos-agent_0.42.7_amd64.msi SERVER=<console>:443 PIN=sha256//<pin> TOKEN=<token> /qn
 ```
 
 Las actualizaciones conservan el enrolamiento: `SERVER`, `PIN` y `TOKEN` solo se necesitan la primera vez.
@@ -160,7 +178,7 @@ Cuando el `.exe` o el `.msi` se descarga con un navegador, SmartScreen puede mos
 
 - elige **Más información → Ejecutar de todas formas**; o
 - antes de ejecutarlo, clic derecho sobre el archivo → **Propiedades** → marca **Desbloquear** → **Aceptar**; o, en
-  PowerShell, `Unblock-File .\vulneraos-agent_0.42.1_amd64.msi`.
+  PowerShell, `Unblock-File .\vulneraos-agent_0.42.7_amd64.msi`.
 
 El comando de instalación de PowerShell y la instalación silenciosa del MSI (GPO, Intune, SCCM) no activan SmartScreen.
 En un dominio, agregar la dirección de la consola a la zona *Intranet local* por GPO también evita el aviso.

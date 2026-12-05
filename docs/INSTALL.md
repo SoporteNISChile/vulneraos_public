@@ -18,30 +18,37 @@ Agents never open a listening port: they connect out to the console with mutual 
 
 ## Downloads
 
-Current version: **0.42.1**. Every file is listed in `SHA256SUMS`, signed with the VulneraOS release key
+Current version: **0.42.7**. Every file is listed in `SHA256SUMS`, signed with the VulneraOS release key
 (see [Verify the downloads](#verify-the-downloads)). All releases: [GitHub](https://github.com/SoporteNISChile/vulneraos_public/releases).
 
 | File | For |
 |---|---|
-| [`install.sh`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/install.sh) | Console installer (Ubuntu) |
-| [`vulneraos_0.42.1_amd64.deb`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/vulneraos_0.42.1_amd64.deb) · [`arm64`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/vulneraos_0.42.1_arm64.deb) | Console package |
-| [`vulneraos-agent_0.42.1_amd64.deb`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/vulneraos-agent_0.42.1_amd64.deb) · [`arm64`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/vulneraos-agent_0.42.1_arm64.deb) | Linux agent, Debian/Ubuntu |
-| [`vulneraos-agent_0.42.1_amd64.rpm`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/vulneraos-agent_0.42.1_amd64.rpm) · [`arm64`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/vulneraos-agent_0.42.1_arm64.rpm) | Linux agent, RHEL/Rocky/AlmaLinux |
-| [`vulneraos-agent_0.42.1_amd64.apk`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/vulneraos-agent_0.42.1_amd64.apk) · [`arm64`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/vulneraos-agent_0.42.1_arm64.apk) | Linux agent, Alpine |
-| [`vulneraos-agent_0.42.1_amd64.msi`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/vulneraos-agent_0.42.1_amd64.msi) | Windows agent, MSI for GPO / Intune / SCCM |
-| [`vulneraos-agent_0.42.1_amd64.exe`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/vulneraos-agent_0.42.1_amd64.exe) · [`arm64`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/vulneraos-agent_0.42.1_arm64.exe) | Windows agent, executable |
-| [`SHA256SUMS`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/SHA256SUMS) · [`SHA256SUMS.sig`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/SHA256SUMS.sig) · [`vulneraos-release-linux-amd64`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/vulneraos-release-linux-amd64) | Checksums, signature and verification tool |
+| [`install.sh`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/install.sh) | Console installer (Ubuntu) |
+| [`vulneraos_0.42.7_amd64.deb`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/vulneraos_0.42.7_amd64.deb) · [`arm64`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/vulneraos_0.42.7_arm64.deb) | Console package |
+| [`vulneraos-agent_0.42.7_amd64.deb`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/vulneraos-agent_0.42.7_amd64.deb) · [`arm64`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/vulneraos-agent_0.42.7_arm64.deb) | Linux agent, Debian/Ubuntu |
+| [`vulneraos-agent_0.42.7_amd64.rpm`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/vulneraos-agent_0.42.7_amd64.rpm) · [`arm64`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/vulneraos-agent_0.42.7_arm64.rpm) | Linux agent, RHEL/Rocky/AlmaLinux |
+| [`vulneraos-agent_0.42.7_amd64.apk`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/vulneraos-agent_0.42.7_amd64.apk) · [`arm64`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/vulneraos-agent_0.42.7_arm64.apk) | Linux agent, Alpine |
+| [`vulneraos-agent_0.42.7_amd64.msi`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/vulneraos-agent_0.42.7_amd64.msi) | Windows agent, MSI for GPO / Intune / SCCM |
+| [`vulneraos-agent_0.42.7_amd64.exe`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/vulneraos-agent_0.42.7_amd64.exe) · [`arm64`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/vulneraos-agent_0.42.7_arm64.exe) | Windows agent, executable |
+| [`SHA256SUMS`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/SHA256SUMS) · [`SHA256SUMS.sig`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/SHA256SUMS.sig) · [`vulneraos-release-linux-amd64`](https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/vulneraos-release-linux-amd64) | Checksums, signature and verification tool |
 
 You do not need to download the agents by hand: the console serves them and gives you a ready-made install command
 (see [Install the agents](#install-the-agents)). The packages above are for offline or managed deployments.
 
 ## Install the console
 
-On a fresh Ubuntu server, as a user with `sudo`:
+On a fresh Ubuntu server, as a user with `sudo`, one fixed command always installs the latest release:
 
 ```bash
-curl -fLO https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/install.sh
-curl -fLO https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/vulneraos_0.42.1_amd64.deb   # or _arm64.deb
+curl -fsSL https://github.com/SoporteNISChile/vulneraos_public/releases/latest/download/install.sh | sudo bash
+```
+
+Prefer to read the script before running it? Download it and the package, then run it by hand:
+
+```bash
+cd ~
+curl -fLO https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/install.sh
+curl -fLO https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/vulneraos_0.42.7_amd64.deb   # or _arm64.deb
 sudo bash install.sh
 ```
 
@@ -59,21 +66,31 @@ Open `https://<server-address>/` (the certificate is self-signed at first; insta
 and shows ten recovery codes. Then:
 
 1. **Wait for the vulnerability data.** The first synchronisation (NVD, CISA KEV, EPSS, distribution advisories, Microsoft)
-   takes 20–30 minutes without an NVD API key. Progress is under *Vulnerabilities → Vulnerability intelligence*, where you
-   can also add a free NVD API key to make it faster.
+   downloads the full CVE history, so it is by far the slowest: allow **about 30 minutes** the first time without an NVD
+   API key (later syncs are incremental and quick). Until it finishes, scans will not find anything. Progress is under
+   *Vulnerabilities → Vulnerability intelligence*, where you can also add a free NVD API key to make it faster.
 2. **Set the authorised scan scope** in `/etc/vulneraos/config.yaml` (`scan.allowed_ranges`) and restart the service:
    `sudo systemctl restart vulneraos`. The console only scans addresses inside it.
 3. **Create users** under *Settings → Users* and, if needed, custom roles under *Settings → Roles*.
 
 ### Upgrade
 
+The same fixed command installs the newest release over an existing one — it always points at the latest version:
+
 ```bash
-curl -fLO https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/vulneraos_0.42.1_amd64.deb
-sudo apt install ./vulneraos_0.42.1_amd64.deb
+curl -fsSL https://github.com/SoporteNISChile/vulneraos_public/releases/latest/download/install.sh | sudo bash
 ```
 
-Before restarting, the package writes a database backup to `/var/lib/vulneraos/backups/`. Agents keep working and update
-themselves from the console.
+Or, with a specific package you downloaded:
+
+```bash
+cd ~
+curl -fLO https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/vulneraos_0.42.7_amd64.deb
+sudo apt install ./vulneraos_0.42.7_amd64.deb
+```
+
+Before restarting, the package writes a database backup to `/var/lib/vulneraos/backups/`. Already-downloaded CVE data is
+kept, and agents keep working and update themselves from the console.
 
 ### Backup
 
@@ -104,9 +121,9 @@ root helper only runs when the console asks for an agent update or a compliance 
 With the package already installed (for example from the downloads above, or your own repository):
 
 ```bash
-sudo apt install ./vulneraos-agent_0.42.1_amd64.deb        # Debian/Ubuntu
-sudo dnf install ./vulneraos-agent_0.42.1_amd64.rpm        # RHEL/Rocky/AlmaLinux
-sudo apk add --allow-untrusted ./vulneraos-agent_0.42.1_amd64.apk   # Alpine
+sudo apt install ./vulneraos-agent_0.42.7_amd64.deb        # Debian/Ubuntu
+sudo dnf install ./vulneraos-agent_0.42.7_amd64.rpm        # RHEL/Rocky/AlmaLinux
+sudo apk add --allow-untrusted ./vulneraos-agent_0.42.7_amd64.apk   # Alpine
 sudo vulneraos-agent enroll -server <console>:8443 -token <token> -pin 'sha256//<pin>'
 ```
 
@@ -118,7 +135,7 @@ checks its SHA-256 and installs the agent as a Windows service, plus a status ic
 For mass deployment use the MSI silently (GPO startup script, Intune, SCCM):
 
 ```powershell
-msiexec /i vulneraos-agent_0.42.1_amd64.msi SERVER=<console>:443 PIN=sha256//<pin> TOKEN=<token> /qn
+msiexec /i vulneraos-agent_0.42.7_amd64.msi SERVER=<console>:443 PIN=sha256//<pin> TOKEN=<token> /qn
 ```
 
 Upgrades keep the enrolment: `SERVER`, `PIN` and `TOKEN` are only needed the first time.
@@ -158,7 +175,7 @@ When the `.exe` or `.msi` comes from a browser download, SmartScreen may show "W
 
 - choose **More info → Run anyway**; or
 - before running it, right-click the file → **Properties** → tick **Unblock** → **OK**; or, in PowerShell,
-  `Unblock-File .\vulneraos-agent_0.42.1_amd64.msi`.
+  `Unblock-File .\vulneraos-agent_0.42.7_amd64.msi`.
 
 The PowerShell install command and the silent MSI install (GPO, Intune, SCCM) do not trigger SmartScreen. On a domain,
 adding the console address to the *Local intranet* zone by GPO also avoids the prompt.

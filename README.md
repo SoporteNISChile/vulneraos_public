@@ -15,20 +15,37 @@ This repository holds the **installers and documentation**. The software is free
 
 ## Download
 
-Latest release: **v0.42.1**, under [Releases](https://github.com/SoporteNISChile/vulneraos_public/releases/latest).
+The latest release is always on the [Releases page](https://github.com/SoporteNISChile/vulneraos_public/releases/latest) — the install command below always fetches it.
 
 | | |
 |---|---|
-| Console (Ubuntu 22.04 / 24.04 / 26.04, amd64 or arm64) | `install.sh` + `vulneraos_0.42.1_amd64.deb` (or `_arm64.deb`) |
+| Console (Ubuntu 22.04 / 24.04 / 26.04, amd64 or arm64) | `install.sh` + `vulneraos_0.42.7_amd64.deb` (or `_arm64.deb`) |
 | Linux agent | `.deb` (Debian/Ubuntu), `.rpm` (RHEL/Rocky/AlmaLinux), `.apk` (Alpine) |
 | Windows agent | `.msi` (GPO / Intune / SCCM) or `.exe` |
 | Verification | `SHA256SUMS`, `SHA256SUMS.sig`, `vulneraos-release-linux-amd64` |
 
 ## Install the console
 
+One fixed command installs or upgrades to the latest release:
+
 ```bash
-curl -fLO https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/install.sh
-curl -fLO https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.1/vulneraos_0.42.1_amd64.deb
+curl -fsSL https://github.com/SoporteNISChile/vulneraos_public/releases/latest/download/install.sh | sudo bash
+```
+
+Or download the script and package and run it by hand:
+
+Un solo comando fijo instala o actualiza a la última versión:
+
+```bash
+curl -fsSL https://github.com/SoporteNISChile/vulneraos_public/releases/latest/download/install.sh | sudo bash
+```
+
+O descarga el script y el paquete y córrelo a mano:
+
+```bash
+cd ~
+curl -fLO https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/install.sh
+curl -fLO https://github.com/SoporteNISChile/vulneraos_public/releases/download/v0.42.7/vulneraos_0.42.7_amd64.deb
 sudo bash install.sh
 ```
 
