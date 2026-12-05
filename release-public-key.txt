@@ -1,0 +1,2 @@
+VulneraOS release signing key (Ed25519, base64):
+PsIFQipJeEAv1Ek+pO+xWJ6gnvsZzOIMEWuJv0boVc0=

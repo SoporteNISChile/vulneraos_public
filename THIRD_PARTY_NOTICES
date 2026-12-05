@@ -1,0 +1,81 @@
+VulneraOS - Third-party data sources and components
+VulneraOS is created by Paulo Colomés (paulo.colomes@nis.cl) - support: soporte@nis.cl
+===================================================
+
+This product uses the NVD API but is not endorsed or certified by the NVD.
+
+National Vulnerability Database (NVD) - NIST
+  https://nvd.nist.gov/  -  NVD Terms of Use: https://nvd.nist.gov/developers/terms-of-use
+
+OSV.dev — Open Source Vulnerabilities - Google / OpenSSF
+  https://osv.dev/  -  licensed per upstream source: https://google.github.io/osv.dev/data/
+
+Ubuntu Security Notices - Canonical Ltd. (via OSV.dev)
+  https://github.com/canonical/ubuntu-security-notices  -  CC BY-SA 4.0
+
+Debian Security Tracker - Debian Security Team (converted by OSV.dev)
+  https://security-tracker.debian.org/  -  see source terms
+
+Alpine SecDB - Alpine Linux (converted by OSV.dev)
+  https://secdb.alpinelinux.org/  -  CC BY-SA 4.0 (https://secdb.alpinelinux.org/license.txt)
+
+Red Hat Security Data - Red Hat, Inc. (via OSV.dev)
+  https://security.access.redhat.com/data  -  CC BY 4.0
+
+Rocky Linux Security Advisories (Apollo) - Rocky Enterprise Software Foundation (via OSV.dev)
+  https://distro-tools.rocky.page/apollo/openapi/#osv  -  BSD
+
+AlmaLinux OSV Database - AlmaLinux OS Foundation (via OSV.dev)
+  https://github.com/AlmaLinux/osv-database  -  MIT
+
+Microsoft Security Update Guide - Microsoft Security Response Center (MSRC)
+  https://msrc.microsoft.com/update-guide  -  Microsoft Terms of Use (Windows fixed builds per CVE, CVRF API)
+
+Known Exploited Vulnerabilities Catalog - CISA
+  https://www.cisa.gov/known-exploited-vulnerabilities-catalog  -  U.S. Government work (public domain)
+
+Exploit Prediction Scoring System (EPSS) - FIRST.org
+  https://www.first.org/epss/  -  free to use with attribution
+  EPSS scores by FIRST.org (https://www.first.org/epss).
+
+Recog fingerprints - Rapid7, Inc.
+  https://github.com/rapid7/recog  -  BSD 2-Clause (bundled; see recogdb/LICENSE in the source tree)
+
+go-rpmdb - Teppei Fukuda and contributors
+  https://github.com/knqyf263/go-rpmdb  -  MIT (agent: reads RPM package databases)
+
+modernc.org/sqlite - The Sqlite Authors / modernc.org
+  https://gitlab.com/cznic/sqlite  -  BSD 3-Clause; SQLite itself is public domain (agent)
+
+golang.org/x/sys - The Go Authors
+  https://pkg.go.dev/golang.org/x/sys  -  BSD 3-Clause (Windows agent: registry, services, network tables)
+
+go-pdf/fpdf - Kurt Jung and the go-pdf contributors
+  https://github.com/go-pdf/fpdf  -  MIT (console: PDF reports)
+
+ProtonMail go-crypto - Proton AG and The Go Authors
+  https://github.com/ProtonMail/go-crypto  -  BSD 3-Clause (console: OpenPGP signing of agent repositories)
+
+CIRCL - Cloudflare, Inc.
+  https://github.com/cloudflare/circl  -  BSD 3-Clause (console: cryptographic primitives used by go-crypto)
+
+Nuclei engine - ProjectDiscovery, Inc.
+  https://github.com/projectdiscovery/nuclei  -  MIT (downloaded at runtime, run as a separate process)
+
+Nuclei templates - ProjectDiscovery, Inc. and contributors
+  https://github.com/projectdiscovery/nuclei-templates  -  MIT (downloaded at runtime)
+
+SCAP Security Guide - ComplianceAsCode project contributors
+  https://github.com/ComplianceAsCode/content  -  BSD 3-Clause (downloaded at runtime; checksum-verified compliance content)
+  Copyright (c) 2012-2017, Red Hat, Inc. and contributors. All rights reserved.
+
+OpenSCAP - OpenSCAP project
+  https://www.open-scap.org/  -  LGPL-2.1 (not distributed: the host agent runs the scanner the administrator installed from the system repositories)
+
+IBM Plex fonts - IBM Corp.
+  https://github.com/IBM/plex  -  SIL Open Font License 1.1 (Sans and Mono in the console, Mono in the PDF reports; license text in OFL-IBMPlex.txt)
+
+Inter font - The Inter Project Authors (Rasmus Andersson)
+  https://github.com/rsms/inter  -  SIL Open Font License 1.1 (embedded in the PDF reports; the VulneraOS wordmark is set in Inter Bold and shipped as outlines; license text in OFL-Inter.txt)
+
+

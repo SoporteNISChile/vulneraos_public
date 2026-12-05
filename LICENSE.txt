@@ -1,0 +1,43 @@
+VulneraOS - End User License Agreement
+Copyright (c) Paulo Colomés (paulo.colomes@nis.cl). All rights reserved.
+
+1. Grant. Paulo Colomés ("Licensor") grants you a free, non-exclusive, non-transferable,
+   revocable licence to install and use VulneraOS (the "Software") in binary form for
+   your own internal security assessment purposes. The Software is licensed, not sold.
+   No source code is provided.
+
+2. Restrictions. You may not reverse engineer, decompile, modify, sublicense, resell or
+   redistribute the Software, nor remove its notices, except where applicable law
+   expressly allows it despite this restriction.
+
+3. Authorized use only. VulneraOS is a vulnerability scanner. You may scan only systems
+   and networks you own or have explicit written authorization to test. You are solely
+   responsible for obtaining that authorization and for complying with all applicable
+   laws. The Licensor accepts no liability for unauthorized or unlawful use.
+
+4. Third-party data and components. The Software uses third-party data feeds and open
+   source components under their own terms; see THIRD_PARTY_NOTICES. This product uses
+   the NVD API but is not endorsed or certified by the NVD.
+
+5. Privacy. The Software stores users, audit records, scan results and credentials you
+   configure only on your own server. Only if an administrator accepts it, it sends a
+   daily anonymous usage report (a random installation ID, the version and the number of
+   agents) to www.vulneraos.com; the receiver derives the country from the connection and
+   does not store the IP address. It makes outbound requests to fetch vulnerability feeds
+   and tools (NVD, CISA, FIRST, OSV, Microsoft MSRC, GitHub for Nuclei and its templates)
+   and to integrations you configure (PatchMon, Slack, Microsoft Teams, Telegram); those
+   services can see your server's IP address.
+
+6. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. A scan
+   result is not a guarantee that a system is free of vulnerabilities, and the Software
+   can produce false positives and false negatives.
+
+7. Limitation of liability. To the maximum extent permitted by law, the Licensor is not
+   liable for any indirect, incidental or consequential damages, or for any loss of data
+   or business, arising from use of the Software, including actions taken through
+   optional patching integrations.
+
+8. Termination. This licence ends automatically if you breach it. On termination you
+   must stop using and delete the Software.
+
+9. Governing law. Chilean law applies; the courts of Santiago, Chile have jurisdiction.
