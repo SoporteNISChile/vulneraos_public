@@ -1,6 +1,6 @@
 # Installation
 
-[Español](INSTALL.es.md) · [www.vulneraos.com](https://www.vulneraos.com/en/)
+[Español](INSTALL.es.md) · [www.vulneraos.com](https://www.vulneraos.com/)
 
 VulneraOS has two parts: the **console** (one Ubuntu server, with its own PostgreSQL database and web interface) and the
 **agents** (one per host you want assessed precisely). The console can also scan hosts over the network without an agent.
@@ -148,7 +148,7 @@ network scans can also raise alerts in an IDS/IPS or EDR, as any vulnerability s
 **Before allowing anything, check that the file is genuine.** Download it only from the
 [GitHub releases](https://github.com/SoporteNISChile/vulneraos_public/releases) or from your own console, and [verify it](#verify-the-downloads) against the signed
 `SHA256SUMS`. If the signature or the checksum does not match, do not allow the file: delete it and tell us through the
-[contact form](https://www.vulneraos.com/en/contact/).
+[contact form](https://www.vulneraos.com/contact/).
 
 Allow only what is needed: the exact file or folder below, never a whole drive, and never by turning protection off.
 
@@ -191,7 +191,7 @@ if your product supports path rules only.
 
 Reporting the detection helps every user: submit the file to
 [Microsoft](https://www.microsoft.com/en-us/wdsi/filesubmission) or to your vendor's false-positive form, and let us know
-through the [contact form](https://www.vulneraos.com/en/contact/) so we can follow it up. Authenticode signing of the Windows agent is
+through the [contact form](https://www.vulneraos.com/contact/) so we can follow it up. Authenticode signing of the Windows agent is
 planned and will remove most of these warnings.
 
 ### Network scans and IDS/IPS

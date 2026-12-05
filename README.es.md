@@ -2,7 +2,7 @@
 
 # VulneraOS
 
-[English](README.md) · [www.vulneraos.com](https://www.vulneraos.com/)
+[English](README.md) · [www.vulneraos.com](https://www.vulneraos.com/es/)
 
 VulneraOS encuentra las vulnerabilidades de tu red y tus equipos, gratis. Compara lo que está instalado en cada equipo
 con inteligencia pública de vulnerabilidades (NVD, CISA KEV, EPSS, los avisos de cada distribución Linux y las
@@ -39,8 +39,8 @@ agentes desde **Activos → Inventario → Nuevo token de enrolamiento**. Guía 
 
 - [Instalación](docs/INSTALL.es.md): requisitos, consola, agentes, avisos de antivirus/SmartScreen, verificación de descargas
 - [Integración con PatchMon](docs/PATCHMON.es.md): parchado automático
-- [Arquitectura y referencia de la consola](https://www.vulneraos.com/docs/)
-- [Telemetría](https://www.vulneraos.com/telemetry/): desactivada salvo que un administrador la acepte; solo un ID de instalación, la versión, la cantidad de agentes y el país
+- [Arquitectura y referencia de la consola](https://www.vulneraos.com/es/docs/)
+- [Telemetría](https://www.vulneraos.com/es/telemetry/): desactivada salvo que un administrador la acepte; solo un ID de instalación, la versión, la cantidad de agentes y el país
 
 ## Verificar una descarga
 
@@ -64,6 +64,6 @@ Este producto usa la API del NVD, pero el NVD no lo respalda ni lo certifica. Ca
 
 ## Soporte
 
-- Preguntas y reportes de errores: [formulario de contacto](https://www.vulneraos.com/contact/) o [issues de GitHub](https://github.com/SoporteNISChile/vulneraos_public/issues)
+- Preguntas y reportes de errores: [formulario de contacto](https://www.vulneraos.com/es/contact/) o [issues de GitHub](https://github.com/SoporteNISChile/vulneraos_public/issues)
 - Problemas de seguridad: ver [SECURITY.md](SECURITY.md)
 - VulneraOS es gratuito. Si te sirve, puedes [aportar por PayPal](https://www.paypal.com/ncp/payment/WZK93KUZ6MEVG).

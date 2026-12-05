@@ -2,7 +2,7 @@
 
 # VulneraOS
 
-[Español](README.es.md) · [www.vulneraos.com](https://www.vulneraos.com/en/)
+[Español](README.es.md) · [www.vulneraos.com](https://www.vulneraos.com/)
 
 VulneraOS finds the vulnerabilities in your network and hosts, free. It compares what is installed on every host with
 public vulnerability intelligence (NVD, CISA KEV, EPSS, the advisories of each Linux distribution and Microsoft's
@@ -39,8 +39,8 @@ Then open `https://<server>/`, sign in as `admin` with the password the installe
 
 - [Installation](docs/INSTALL.md): requirements, console, agents, antivirus/SmartScreen warnings, verifying downloads
 - [PatchMon integration](docs/PATCHMON.md): automatic patching
-- [Architecture and console reference](https://www.vulneraos.com/en/docs/)
-- [Telemetry](https://www.vulneraos.com/en/telemetry/): off unless an administrator accepts; only an installation ID, the version, the number of agents and the country
+- [Architecture and console reference](https://www.vulneraos.com/docs/)
+- [Telemetry](https://www.vulneraos.com/telemetry/): off unless an administrator accepts; only an installation ID, the version, the number of agents and the country
 
 ## Verify a download
 
@@ -64,6 +64,6 @@ This product uses the NVD API but is not endorsed or certified by the NVD. Each 
 
 ## Support
 
-- Questions and bug reports: [contact form](https://www.vulneraos.com/en/contact/) or [GitHub issues](https://github.com/SoporteNISChile/vulneraos_public/issues)
+- Questions and bug reports: [contact form](https://www.vulneraos.com/contact/) or [GitHub issues](https://github.com/SoporteNISChile/vulneraos_public/issues)
 - Security issues: see [SECURITY.md](SECURITY.md)
 - VulneraOS is free. If it helps you, you can [contribute through PayPal](https://www.paypal.com/ncp/payment/WZK93KUZ6MEVG).

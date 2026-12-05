@@ -1,6 +1,6 @@
 # PatchMon integration
 
-[Español](PATCHMON.es.md) · [www.vulneraos.com](https://www.vulneraos.com/en/)
+[Español](PATCHMON.es.md) · [www.vulneraos.com](https://www.vulneraos.com/)
 
 VulneraOS finds which hosts are vulnerable and which packages fix them. [PatchMon](https://patchmon.net) is an open-source
 patch management platform with its own agent that installs updates. Together, the console can patch a vulnerable host

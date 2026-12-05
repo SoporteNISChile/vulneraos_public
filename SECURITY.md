@@ -1,6 +1,6 @@
 # Security policy
 
-Report a vulnerability in VulneraOS privately through the [contact form](https://www.vulneraos.com/en/contact/),
+Report a vulnerability in VulneraOS privately through the [contact form](https://www.vulneraos.com/contact/),
 with "Security" in the message, the affected version and how to reproduce it. Please do not open a public issue for
 security problems. We answer within a few working days and credit the reporter in the release notes if they wish.
 

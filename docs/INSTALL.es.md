@@ -1,6 +1,6 @@
 # Instalación
 
-[English](INSTALL.md) · [www.vulneraos.com](https://www.vulneraos.com/)
+[English](INSTALL.md) · [www.vulneraos.com](https://www.vulneraos.com/es/)
 
 VulneraOS tiene dos partes: la **consola** (un servidor Ubuntu, con su propia base de datos PostgreSQL e interfaz web) y los
 **agentes** (uno por cada host que quieras evaluar con precisión). La consola también puede escanear hosts por la red sin agente.
@@ -149,7 +149,7 @@ como cualquier escáner de vulnerabilidades.
 **Antes de permitir nada, comprueba que el archivo es auténtico.** Descárgalo solo desde los
 [releases de GitHub](https://github.com/SoporteNISChile/vulneraos_public/releases) o desde tu propia consola, y [verifícalo](#verificar-las-descargas) contra el
 `SHA256SUMS` firmado. Si la firma o la suma no coinciden, no lo permitas: bórralo y avísanos por el
-[formulario de contacto](https://www.vulneraos.com/contact/).
+[formulario de contacto](https://www.vulneraos.com/es/contact/).
 
 Permite solo lo necesario: el archivo o la carpeta exactos que se indican abajo, nunca un disco completo, y nunca
 desactivando la protección.
@@ -195,7 +195,7 @@ cuando los agentes se actualicen, o permite la ruta `C:\Program Files\VulneraOS 
 
 Reportar la detección ayuda a todos los usuarios: envía el archivo a
 [Microsoft](https://www.microsoft.com/es-es/wdsi/filesubmission) o al formulario de falsos positivos de tu proveedor, y
-avísanos por el [formulario de contacto](https://www.vulneraos.com/contact/) para darle seguimiento. La firma Authenticode del
+avísanos por el [formulario de contacto](https://www.vulneraos.com/es/contact/) para darle seguimiento. La firma Authenticode del
 agente de Windows está planificada y eliminará la mayoría de estos avisos.
 
 ### Escaneos de red e IDS/IPS
